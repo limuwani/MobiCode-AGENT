@@ -17,7 +17,7 @@ Designed for use with Codex, Claude Code, and Cursor. Skill discovery and instal
 
 ## Important limitation
 
-This is an instruction package, **not a live remote-control integration**. It does not automatically connect a desktop agent to mobiCode's private Android workspace. To work on a project, make it accessible to the agent by exporting it, using a shared folder, or pushing/cloning it through Git. The skill explains this boundary and avoids claiming access it does not have.
+This is an instruction package, **not a live remote-control integration**. It does not automatically connect a desktop agent to mobiCode's private Android workspace. To work on a project, first make a copy accessible to the agent using mobiCode's available export/file-transfer workflow, or push the project to Git and clone it into the agent's accessible environment. The skill explains this boundary and avoids claiming access it does not have.
 
 ## Package contents
 
